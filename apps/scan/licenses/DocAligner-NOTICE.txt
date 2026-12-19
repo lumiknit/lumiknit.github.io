@@ -1,0 +1,11 @@
+DocAligner
+Source: https://github.com/DocsaidLab/DocAligner
+Upstream citation author: Ze Yuan (2023)
+Project: DocsaidLab
+License: Apache License, Version 2.0
+
+Bundled model: lcnet100_h_e_bifpn_256_fp32.onnx
+The model weights are redistributed without modification.
+Paper Scan integrates the model with browser-side preprocessing and postprocessing.
+
+See DocAligner-LICENSE.txt for the upstream license text.
